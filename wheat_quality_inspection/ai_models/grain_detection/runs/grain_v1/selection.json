@@ -1,0 +1,8 @@
+{
+  "selected_by": "best validation fitness (valid split only)",
+  "device": "0",
+  "imgsz": 1024,
+  "epochs_requested": 80,
+  "best": "ai_models/grain_detection/runs/grain_v1/weights/best.pt",
+  "dataset_license": "CC BY-NC-SA 4.0 (non-commercial)"
+}

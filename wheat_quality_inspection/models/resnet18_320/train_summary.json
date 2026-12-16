@@ -1,0 +1,21 @@
+{
+  "best_epoch": 12,
+  "best_valid_macro_f1": 0.7929800089069127,
+  "device": "cuda",
+  "peak_gpu_mem_mb": 974.46240234375,
+  "args": {
+    "split": "data/splits/split.csv",
+    "mapping": "data/splits/label_mapping.json",
+    "arch": "resnet18",
+    "img_size": 320,
+    "batch_size": 32,
+    "epochs": 30,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.1,
+    "patience": 8,
+    "workers": 4,
+    "seed": 42,
+    "out": null
+  }
+}

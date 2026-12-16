@@ -1,0 +1,6 @@
+{
+  "checkpoint": "models/mobilenet_v3_small_320/best.pt",
+  "selected_on": "valid split only (models/model_selection_valid.csv)",
+  "reason": "All three architectures are tied within overlapping 95% CIs on valid macro-F1 (0.78-0.80). MobileNetV3-Small has the highest point estimate (0.7985) and is the smallest (1.53M params, 5.9 MB) and fastest. Flip-TTA and a 3-model ensemble did not improve valid macro-F1, so neither is used.",
+  "test_evaluated": "once, after this selection was fixed"
+}

@@ -1,0 +1,19 @@
+{
+  "checkpoint": "models\\mobilenet_v3_small_320\\best.pt",
+  "md5": "303f60962262e995379620087dcca714",
+  "size_mb": 5.923799514770508,
+  "load_seconds_cpu": 0.062343399999999605,
+  "arch": "mobilenet_v3_small",
+  "classes": [
+    "healthy",
+    "damaged",
+    "healthy-70-60",
+    "healthy-50-40"
+  ],
+  "img_size": 320,
+  "epoch": 10,
+  "n_params": 1521956,
+  "eval_mode": true,
+  "valid_macro_f1_saved": 0.7985385048673729,
+  "valid_macro_f1_recomputed": 0.7723012575468381
+}

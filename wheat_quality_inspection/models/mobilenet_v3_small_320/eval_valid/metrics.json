@@ -1,0 +1,76 @@
+{
+  "accuracy": 0.9547511312217195,
+  "balanced_accuracy": 0.8575919307998349,
+  "macro_f1": 0.7985385048673729,
+  "per_class": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 0.9765258215962441,
+      "f1": 0.98812351543943,
+      "support": 426
+    },
+    "damaged": {
+      "precision": 0.9494949494949495,
+      "recall": 0.9353233830845771,
+      "f1": 0.9423558897243107,
+      "support": 201
+    },
+    "healthy-70-60": {
+      "precision": 0.6571428571428571,
+      "recall": 0.8518518518518519,
+      "f1": 0.7419354838709677,
+      "support": 27
+    },
+    "healthy-50-40": {
+      "precision": 0.42857142857142855,
+      "recall": 0.6666666666666666,
+      "f1": 0.5217391304347826,
+      "support": 9
+    }
+  },
+  "confusion_matrix": [
+    [
+      416,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      188,
+      9,
+      4
+    ],
+    [
+      0,
+      0,
+      23,
+      4
+    ],
+    [
+      0,
+      0,
+      3,
+      6
+    ]
+  ],
+  "ci": {
+    "accuracy_95ci": [
+      0.9260865061461259,
+      0.9789813355956855
+    ],
+    "macro_f1_95ci": [
+      0.6461583786167465,
+      0.8882064593278447
+    ],
+    "n_boot": 1000,
+    "n_groups": 120
+  },
+  "split": "valid",
+  "n_images": 663,
+  "n_source_photos": 221,
+  "checkpoint": "models/mobilenet_v3_small_320/best.pt",
+  "arch": "mobilenet_v3_small",
+  "img_size": 320,
+  "note": "Counts are photos (3 augmented copies per source photo), not physical grains."
+}

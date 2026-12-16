@@ -1,0 +1,49 @@
+kind,name,pred,confidence,passes_0.60_threshold,quality_warnings
+non-wheat photo (Windows wallpaper),img0_1920x1200.jpg,healthy,0.5987876057624817,False,
+non-wheat photo (Windows wallpaper),img19_1920x1200.jpg,healthy,0.5502886176109314,False,Image is very dark.
+non-wheat photo (Windows wallpaper),img100.jpg,healthy,0.37210068106651306,False,Image looks blurry.
+non-wheat photo (Windows wallpaper),img101.jpg,healthy,0.69971764087677,True,Image is very dark.; Image looks blurry.
+non-wheat photo (Windows wallpaper),img102.jpg,healthy,0.5267882943153381,False,Image looks blurry.
+non-wheat photo (Windows wallpaper),img103.jpg,healthy,0.3969818651676178,False,Image is very dark.
+non-wheat photo (Windows wallpaper),img104.jpg,healthy,0.5734584927558899,False,Image looks blurry.
+non-wheat photo (Windows wallpaper),img105.jpg,healthy-70-60,0.37688809633255005,False,Very low contrast; the kernel may not be visible.; Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeDark000.jpg,healthy,0.5468707084655762,False,
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeDark001.jpg,healthy,0.6683060526847839,True,Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeDark002.jpg,healthy,0.7010451555252075,True,Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeDark003.jpg,healthy,0.6923450827598572,True,Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeLight000.jpg,healthy,0.577404260635376,False,
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeLight001.jpg,healthy,0.557870090007782,False,Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeLight002.jpg,healthy,0.5997436046600342,False,Image looks blurry.
+non-wheat photo (Windows wallpaper),TouchKeyboardThemeLight003.jpg,healthy,0.605029821395874,True,Image looks blurry.
+non-wheat photo (Windows wallpaper),img14.jpg,healthy,0.5959041714668274,False,
+non-wheat photo (Windows wallpaper),img50.jpg,healthy,0.39627236127853394,False,
+non-wheat photo (Windows wallpaper),img20.jpg,healthy,0.721044659614563,True,Image is very dark.; Image looks blurry.
+non-wheat photo (Windows wallpaper),img21.jpg,healthy,0.69971764087677,True,Image is very dark.; Image looks blurry.
+non-wheat photo (Windows wallpaper),img22.jpg,healthy,0.733713686466217,True,Image is very dark.; Image looks blurry.
+non-wheat photo (Windows wallpaper),img23.jpg,healthy,0.667016863822937,True,Image is very dark.; Image looks blurry.
+non-wheat photo (Windows wallpaper),img24.jpg,healthy,0.49969977140426636,False,Image is very dark.
+non-wheat photo (Windows wallpaper),img25.jpg,healthy,0.4763968288898468,False,Image is very dark.
+non-wheat photo (Windows wallpaper),img26.jpg,healthy,0.4497058093547821,False,Image is very dark.
+non-wheat photo (Windows wallpaper),img27.jpg,healthy,0.5221390128135681,False,
+non-wheat photo (Windows wallpaper),img28.jpg,healthy-70-60,0.3502503037452698,False,
+non-wheat photo (Windows wallpaper),img29.jpg,healthy-70-60,0.506840705871582,False,
+non-wheat photo (Windows wallpaper),img30.jpg,healthy,0.5702258348464966,False,
+non-wheat photo (Windows wallpaper),img31.jpg,healthy-70-60,0.34019017219543457,False,
+synthetic: blank background,"(128, 128, 128)",healthy-70-60,0.3611209988594055,False,Very low contrast; the kernel may not be visible.; Image looks blurry.
+synthetic: blank background,"(240, 235, 220)",healthy-70-60,0.3588736355304718,False,Image is very bright / overexposed.; Very low contrast; the kernel may not be visible.; Image looks blurry.
+synthetic: blank background,"(20, 20, 20)",healthy,0.3604809045791626,False,Image is very dark.; Very low contrast; the kernel may not be visible.; Image looks blurry.
+synthetic: random noise,noise0,healthy,0.47018963098526,False,
+synthetic: random noise,noise1,healthy,0.4922473728656769,False,
+synthetic: random noise,noise2,healthy,0.4574226438999176,False,
+multi-kernel mosaic 2x2,mosaic2_0,healthy,0.6994665861129761,True,
+multi-kernel mosaic 2x2,mosaic2_1,healthy,0.3865683078765869,False,
+multi-kernel mosaic 2x2,mosaic2_2,healthy,0.5177731513977051,False,
+multi-kernel mosaic 2x2,mosaic2_3,healthy,0.7325422167778015,True,
+multi-kernel mosaic 2x2,mosaic2_4,healthy,0.7857003211975098,True,
+multi-kernel mosaic 2x2,mosaic2_5,damaged,0.5310314297676086,False,
+multi-kernel mosaic 3x3,mosaic3_0,healthy,0.3732254207134247,False,
+multi-kernel mosaic 3x3,mosaic3_1,healthy,0.44018229842185974,False,
+multi-kernel mosaic 3x3,mosaic3_2,damaged,0.45258617401123047,False,
+multi-kernel mosaic 3x3,mosaic3_3,damaged,0.2900829017162323,False,
+multi-kernel mosaic 3x3,mosaic3_4,healthy,0.5100014805793762,False,
+multi-kernel mosaic 3x3,mosaic3_5,damaged,0.3343905806541443,False,

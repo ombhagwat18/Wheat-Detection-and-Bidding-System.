@@ -1,0 +1,23 @@
+{
+ "T_fitted_on_valid": 0.5700000000000001,
+ "valid_T1.00": {
+  "ece": 0.236,
+  "coverage_at_0.60": 0.925,
+  "acc_covered_0.60": 0.967
+ },
+ "valid_T0.57": {
+  "ece": 0.042,
+  "coverage_at_0.60": 0.97,
+  "acc_covered_0.60": 0.963
+ },
+ "test_T1.00": {
+  "ece": 0.218,
+  "coverage_at_0.60": 0.917,
+  "acc_covered_0.60": 0.956
+ },
+ "test_T0.57": {
+  "ece": 0.043,
+  "coverage_at_0.60": 0.969,
+  "acc_covered_0.60": 0.945
+ }
+}

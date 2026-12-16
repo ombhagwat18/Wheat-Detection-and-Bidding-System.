@@ -1,0 +1,26 @@
+{
+  "device": "cpu",
+  "torch_threads": 14,
+  "model_load_s": 0.05131029999999992,
+  "predict_512": {
+    "median_ms": 41.40684999999955,
+    "p95_ms": 50.929540000000046
+  },
+  "predict_512_gradcam": {
+    "median_ms": 206.2772500000003,
+    "p95_ms": 253.94063500000007
+  },
+  "predict_12mp_phone_photo": {
+    "median_ms": 302.99955,
+    "p95_ms": 321.80137499999955
+  },
+  "decode_and_predict_12mp_jpeg": {
+    "median_ms": 375.89550000000037,
+    "p95_ms": 414.55641000000026
+  },
+  "batch32_throughput_img_per_s": 84.2609165612856,
+  "rss_mb_before_load": 506.51171875,
+  "rss_mb_after_load": 530.0703125,
+  "rss_mb_after_tests": 1295.54296875,
+  "peak_rss_mb": 1295.54296875
+}

@@ -1,0 +1,178 @@
+{
+  "weights": "ai_models/grain_detection/runs/grain_v1/weights/best.pt",
+  "md5": "ef89da3285362efbb66ac38a531da0a2",
+  "device": "0",
+  "imgsz": 1024,
+  "tile_px": 1500,
+  "tile_test": {
+    "box_mAP50": 0.5739527162881158,
+    "box_mAP50_95": 0.4094171206641695,
+    "per_class": {
+      "normal": {
+        "precision": 0.4832882697194059,
+        "recall": 0.7955422203171881,
+        "mAP50": 0.5163248754433379,
+        "mAP50_95": 0.37948503151321344
+      },
+      "sprouted": {
+        "precision": 0.4168322166789933,
+        "recall": 0.9516709511568123,
+        "mAP50": 0.7882871010550702,
+        "mAP50_95": 0.5703754607676272
+      },
+      "fusarium_shriveled": {
+        "precision": 0.2710212688973046,
+        "recall": 0.14238474460279835,
+        "mAP50": 0.24223125634530376,
+        "mAP50_95": 0.18089663259311203
+      },
+      "black_point": {
+        "precision": 0.8537718891239923,
+        "recall": 0.9277722075467829,
+        "mAP50": 0.9593657698731418,
+        "mAP50_95": 0.7305408263065478
+      },
+      "moldy": {
+        "precision": 0.16602718498665284,
+        "recall": 0.14892344497607657,
+        "mAP50": 0.13972136101021776,
+        "mAP50_95": 0.10281810406252963
+      },
+      "broken": {
+        "precision": 1.0,
+        "recall": 0.0,
+        "mAP50": 0.13510950914116077,
+        "mAP50_95": 0.0868853673588956
+      },
+      "pest_damaged": {
+        "precision": 0.8520162611147774,
+        "recall": 0.6975837879968823,
+        "mAP50": 0.8250998196620166,
+        "mAP50_95": 0.6122551475649525
+      },
+      "impurity": {
+        "precision": 0.8919874739265714,
+        "recall": 0.9749262536873157,
+        "mAP50": 0.9854820377746778,
+        "mAP50_95": 0.6120803951464773
+      }
+    }
+  },
+  "full_photo_test": {
+    "photos": 59,
+    "conf_threshold": 0.3,
+    "match_iou": 0.5,
+    "kernels_in_ground_truth": 10428,
+    "kernels_predicted": 10306,
+    "matched": 10147,
+    "recall_kernel_found": 0.9730533179900268,
+    "precision_box_is_a_kernel": 0.9845720939258684,
+    "class_accuracy_on_matched": 0.5047797378535528,
+    "per_class_recall_on_matched": {
+      "normal": 0.0906274206041828,
+      "sprouted": 0.9906629318394025,
+      "fusarium_shriveled": 0.4616048317515099,
+      "black_point": 0.9965116279069768,
+      "moldy": 0.032044198895027624,
+      "broken": 0.0,
+      "pest_damaged": 0.8129395218002813,
+      "impurity": 0.9994532531437944
+    },
+    "count_ground_truth_vs_predicted": {
+      "normal": [
+        2619,
+        712
+      ],
+      "sprouted": [
+        1081,
+        4292
+      ],
+      "fusarium_shriveled": [
+        1241,
+        1311
+      ],
+      "black_point": [
+        862,
+        1063
+      ],
+      "moldy": [
+        935,
+        116
+      ],
+      "broken": [
+        1111,
+        0
+      ],
+      "pest_damaged": [
+        712,
+        835
+      ],
+      "impurity": [
+        1867,
+        1977
+      ]
+    },
+    "per_photo_count_error": {
+      "median": 0.010101010101010102,
+      "max": 0.4074074074074074
+    },
+    "confusion_gt_to_pred": {
+      "normal": {
+        "sprouted": 2272,
+        "normal": 234,
+        "black_point": 7,
+        "pest_damaged": 64,
+        "moldy": 3,
+        "fusarium_shriveled": 2
+      },
+      "sprouted": {
+        "sprouted": 1061,
+        "pest_damaged": 4,
+        "normal": 6
+      },
+      "fusarium_shriveled": {
+        "fusarium_shriveled": 535,
+        "black_point": 89,
+        "normal": 165,
+        "sprouted": 314,
+        "moldy": 38,
+        "pest_damaged": 17,
+        "impurity": 1
+      },
+      "black_point": {
+        "black_point": 857,
+        "normal": 3
+      },
+      "moldy": {
+        "sprouted": 465,
+        "normal": 286,
+        "fusarium_shriveled": 14,
+        "moldy": 29,
+        "black_point": 106,
+        "pest_damaged": 5
+      },
+      "broken": {
+        "fusarium_shriveled": 734,
+        "pest_damaged": 158,
+        "impurity": 74,
+        "moldy": 37,
+        "sprouted": 23,
+        "normal": 3,
+        "black_point": 1
+      },
+      "pest_damaged": {
+        "normal": 1,
+        "sprouted": 132,
+        "pest_damaged": 578
+      },
+      "impurity": {
+        "impurity": 1828,
+        "moldy": 1
+      }
+    },
+    "ms_per_photo": {
+      "median": 1022.3398999951314,
+      "p95": 1181.7076199775329
+    }
+  }
+}

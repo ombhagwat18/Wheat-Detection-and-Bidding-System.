@@ -1,0 +1,4 @@
+# Local only: raw dataset, downloads (19 GB) and helper tools (hold a login token)
+/_downloads/
+/_tools/
+/WheatVision*/

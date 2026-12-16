@@ -1,0 +1,10 @@
+valid (clean)              n= 663 | old: any warning  23.1% | new: any warning   0.0%, scene flagged   0.0%
+test (clean)               n= 651 | old: any warning  16.6% | new: any warning   1.2%, scene flagged   1.2%
+test blur r2               n= 200 | old: any warning 100.0% | new: any warning 100.0%, scene flagged   1.0%
+test brightness x0.3       n= 200 | old: any warning 100.0% | new: any warning 100.0%, scene flagged   0.5%
+test brightness x1.6       n= 200 | old: any warning  97.5% | new: any warning  83.5%, scene flagged   1.5%
+test contrast x0.4         n= 200 | old: any warning 100.0% | new: any warning  56.5%, scene flagged   0.5%
+test 2x2 mosaics           n=  40 | old: any warning   2.5% | new: any warning 100.0%, scene flagged 100.0%
+test 3x3 mosaics           n=  20 | old: any warning   0.0% | new: any warning 100.0%, scene flagged 100.0%
+Windows wallpapers (all)   n=  36 | old: any warning  69.4% | new: any warning 100.0%, scene flagged  80.6%
+blank / noise              n=   6 | old: any warning  50.0% | new: any warning 100.0%, scene flagged 100.0%

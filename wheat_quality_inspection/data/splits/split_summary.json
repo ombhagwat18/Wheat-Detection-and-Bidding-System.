@@ -1,0 +1,120 @@
+{
+  "seed": 42,
+  "grouping": "capture second (WhatsApp timestamp), which contains all Roboflow copies of a source photo",
+  "classes": [
+    "healthy",
+    "damaged",
+    "healthy-70-60",
+    "healthy-50-40"
+  ],
+  "label_map": {
+    "healthy": "healthy",
+    "damage": "damaged",
+    "insectdamage": "damaged",
+    "staindamage": "damaged",
+    "shriveledseed": "damaged",
+    "healthy-70-60": "healthy-70-60",
+    "healthy-50-40": "healthy-50-40",
+    "objects": null,
+    "unknown": null
+  },
+  "mapping_reasons": {
+    "damaged": "insectdamage (5 sources), staindamage (8) and shriveledseed (1) are all defective kernels with too few photos to learn as separate classes; merged into damaged. Original folder is preserved in `sublabel`.",
+    "healthy-70-60 / healthy-50-40": "kept separate: visually distinct (greener kernels), 58 and 25 source photos. Meaning is 'percentage-based selection' per the dataset owner; the exact definition is not documented.",
+    "excluded": "objects (1 source photo, not a wheat kernel) and unknown (2 source photos, no annotations) cannot be learned or evaluated."
+  },
+  "n_images_used": 4473,
+  "n_images_excluded": 9,
+  "excluded_by_folder": {
+    "unknown": 6,
+    "objects": 3
+  },
+  "n_groups": 840,
+  "images_per_class_split": {
+    "healthy": {
+      "train": 2016,
+      "valid": 426,
+      "test": 411
+    },
+    "damaged": {
+      "train": 972,
+      "valid": 201,
+      "test": 198
+    },
+    "healthy-70-60": {
+      "train": 123,
+      "valid": 27,
+      "test": 24
+    },
+    "healthy-50-40": {
+      "train": 48,
+      "valid": 9,
+      "test": 18
+    }
+  },
+  "source_photos_per_class_split": {
+    "healthy": {
+      "train": 672,
+      "valid": 142,
+      "test": 137
+    },
+    "damaged": {
+      "train": 324,
+      "valid": 67,
+      "test": 66
+    },
+    "healthy-70-60": {
+      "train": 41,
+      "valid": 9,
+      "test": 8
+    },
+    "healthy-50-40": {
+      "train": 16,
+      "valid": 3,
+      "test": 6
+    }
+  },
+  "images_per_original_folder_split": {
+    "damage": {
+      "train": 942,
+      "valid": 189,
+      "test": 198
+    },
+    "healthy": {
+      "train": 2016,
+      "valid": 426,
+      "test": 411
+    },
+    "healthy-50-40": {
+      "train": 48,
+      "valid": 9,
+      "test": 18
+    },
+    "healthy-70-60": {
+      "train": 123,
+      "valid": 27,
+      "test": 24
+    },
+    "insectdamage": {
+      "train": 9,
+      "valid": 6,
+      "test": 0
+    },
+    "shriveledseed": {
+      "train": 0,
+      "valid": 3,
+      "test": 0
+    },
+    "staindamage": {
+      "train": 21,
+      "valid": 3,
+      "test": 0
+    }
+  },
+  "leakage_checks": {
+    "group_crossing_splits": 0,
+    "source_id_crossing_splits": 0,
+    "md5_crossing_splits": 0
+  },
+  "note": "Image counts are photo counts (3 augmented copies per source photo), not physical grain counts."
+}

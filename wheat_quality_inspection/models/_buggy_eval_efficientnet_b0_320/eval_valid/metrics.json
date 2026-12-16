@@ -1,0 +1,76 @@
+{
+  "accuracy": 0.9532428355957768,
+  "balanced_accuracy": 0.7833076402027421,
+  "macro_f1": 0.7509912126938053,
+  "per_class": {
+    "healthy": {
+      "precision": 0.9906103286384976,
+      "recall": 0.9906103286384976,
+      "f1": 0.9906103286384976,
+      "support": 426
+    },
+    "damaged": {
+      "precision": 0.9685863874345549,
+      "recall": 0.9203980099502488,
+      "f1": 0.9438775510204082,
+      "support": 201
+    },
+    "healthy-70-60": {
+      "precision": 0.6176470588235294,
+      "recall": 0.7777777777777778,
+      "f1": 0.6885245901639345,
+      "support": 27
+    },
+    "healthy-50-40": {
+      "precision": 0.3333333333333333,
+      "recall": 0.4444444444444444,
+      "f1": 0.380952380952381,
+      "support": 9
+    }
+  },
+  "confusion_matrix": [
+    [
+      422,
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      185,
+      8,
+      4
+    ],
+    [
+      0,
+      2,
+      21,
+      4
+    ],
+    [
+      0,
+      0,
+      5,
+      4
+    ]
+  ],
+  "ci": {
+    "accuracy_95ci": [
+      0.9244625703021505,
+      0.9772778460278461
+    ],
+    "macro_f1_95ci": [
+      0.6305586713447908,
+      0.8270160511759397
+    ],
+    "n_boot": 1000,
+    "n_groups": 120
+  },
+  "split": "valid",
+  "n_images": 663,
+  "n_source_photos": 221,
+  "checkpoint": "models/efficientnet_b0_320/best.pt",
+  "arch": "efficientnet_b0",
+  "img_size": 320,
+  "note": "Counts are photos (3 augmented copies per source photo), not physical grains."
+}

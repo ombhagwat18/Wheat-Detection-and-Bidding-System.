@@ -1,0 +1,21 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+frontend/dist/
+storage/original/*
+storage/annotated/*
+storage/reports/*
+!storage/original/.gitkeep
+!storage/annotated/.gitkeep
+logs/
+.pytest_cache/
+
+# Datasets (1.2 GB) are rebuilt by scripts/build_yolo_dataset.py and scripts/build_graindet_dataset.py
+ai_models/*/dataset/
+
+# Weights: keep only the three the app loads; the rest are duplicates, old runs or downloadable base models
+*.pt
+!models/mobilenet_v3_small_320/best.pt
+!ai_models/detection/runs/kernel_region_v2/weights/best.pt
+!ai_models/grain_detection/runs/grain_v1/weights/best.pt

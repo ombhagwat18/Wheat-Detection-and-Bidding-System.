@@ -1,0 +1,24 @@
+{
+  "classes": [
+    "healthy",
+    "damaged",
+    "healthy-70-60",
+    "healthy-50-40"
+  ],
+  "folder_to_class": {
+    "healthy": "healthy",
+    "damage": "damaged",
+    "insectdamage": "damaged",
+    "staindamage": "damaged",
+    "shriveledseed": "damaged",
+    "healthy-70-60": "healthy-70-60",
+    "healthy-50-40": "healthy-50-40",
+    "objects": null,
+    "unknown": null
+  },
+  "reasons": {
+    "damaged": "insectdamage (5 sources), staindamage (8) and shriveledseed (1) are all defective kernels with too few photos to learn as separate classes; merged into damaged. Original folder is preserved in `sublabel`.",
+    "healthy-70-60 / healthy-50-40": "kept separate: visually distinct (greener kernels), 58 and 25 source photos. Meaning is 'percentage-based selection' per the dataset owner; the exact definition is not documented.",
+    "excluded": "objects (1 source photo, not a wheat kernel) and unknown (2 source photos, no annotations) cannot be learned or evaluated."
+  }
+}
